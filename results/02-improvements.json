@@ -5725,31 +5725,337 @@
         "question": "Какая ставка по ипотеке для сотрудников банка «Горизонт»?"
       },
       "Q31": {
-        "error": "OpenRouter вернул HTTP 429 для text-embedding-3-small. Превышен лимит запросов. Повторите позже.",
+        "sources": [
+          {
+            "id": "OPS-05:2",
+            "title": "OPS-05",
+            "text": "Если проведены обе суммы за один заказ, запросите подтверждение единственной покупки и передайте обе операции специалисту по спорам. До рассмотрения не подтверждайте ошибку продавца.",
+            "path": "operations/OPS-05 — Проверка двойного списания за покупку.md",
+            "url": "/docs-bank/OPS-05",
+            "score": 0.032787,
+            "metric": "rrf",
+            "cited": false
+          },
+          {
+            "id": "OPS-05:1",
+            "title": "OPS-05",
+            "text": "Сравните статусы двух записей. Если одна сумма заблокирована, а вторая проведена, дождитесь результата обработки блокировки. Две записи не всегда означают два расчёта.",
+            "path": "operations/OPS-05 — Проверка двойного списания за покупку.md",
+            "url": "/docs-bank/OPS-05",
+            "score": 0.032258,
+            "metric": "rrf",
+            "cited": false
+          }
+        ],
+        "answer": null,
+        "search_ms": 1179,
+        "generation_ms": 0,
+        "unknown_citations": [],
+        "evaluation": {
+          "found": 2,
+          "total": 2,
+          "complete": true,
+          "checks": [
+            {
+              "source": "OPS-05:1",
+              "quote": "Сравните статусы двух записей.",
+              "hits": [
+                "OPS-05:1"
+              ]
+            },
+            {
+              "source": "OPS-05:2",
+              "quote": "Если проведены обе суммы за один заказ, запросите подтверждение единственной покупки и передайте обе операции специалисту по спорам.",
+              "hits": [
+                "OPS-05:2"
+              ]
+            }
+          ]
+        },
+        "mode": "student-v3 · гибрид BM25 + векторы",
+        "generation_error": null,
+        "elapsed_ms": 1179,
         "question": "Вчера в приложении увидел две одинаковые суммы по одному заказу. Меня точно дважды рассчитали?"
       },
       "Q32": {
-        "error": "OpenRouter вернул HTTP 429 для text-embedding-3-small. Превышен лимит запросов. Повторите позже.",
+        "sources": [
+          {
+            "id": "CR-01:1",
+            "title": "CR-01",
+            "text": "Комиссия за снятие наличных с кредитной карты Standard Credit составляет 3% от всей суммы плюс 390 ₽ за каждую выдачу. Действует в любых банкоматах, в том числе у партнёров.",
+            "path": "credit/CR-01 — Снятие наличных и льготный период по Standard Credit.md",
+            "url": "/docs-bank/CR-01",
+            "score": 0.032787,
+            "metric": "rrf",
+            "cited": false
+          },
+          {
+            "id": "CR-01:2",
+            "title": "CR-01",
+            "text": "В льготный период входят только покупки. Снятие наличных и переводы исключены. Размер обязательного платежа указан в ежемесячной выписке.",
+            "path": "credit/CR-01 — Снятие наличных и льготный период по Standard Credit.md",
+            "url": "/docs-bank/CR-01",
+            "score": 0.032258,
+            "metric": "rrf",
+            "cited": false
+          }
+        ],
+        "answer": null,
+        "search_ms": 733,
+        "generation_ms": 0,
+        "unknown_citations": [],
+        "evaluation": {
+          "found": 1,
+          "total": 1,
+          "complete": true,
+          "checks": [
+            {
+              "source": "CR-01:1",
+              "quote": "Комиссия за снятие наличных с кредитной карты Standard Credit составляет 3% от всей суммы плюс 390 ₽ за каждую выдачу.",
+              "hits": [
+                "CR-01:1"
+              ]
+            }
+          ]
+        },
+        "mode": "student-v3 · гибрид BM25 + векторы",
+        "generation_error": null,
+        "elapsed_ms": 733,
         "question": "Почему за снятие 10 000 ₽ в собственном банкомате по Standard Credit взяли 690 ₽?"
       },
       "Q33": {
-        "error": "OpenRouter вернул HTTP 429 для text-embedding-3-small. Превышен лимит запросов. Повторите позже.",
+        "sources": [
+          {
+            "id": "LOY-02:1",
+            "title": "LOY-02",
+            "text": "Неиспользованные баллы аннулируются в конце последнего дня шестого календарного месяца после месяца зачисления. Сначала расходуются самые старые баллы. Операция отображается с кодом EXP в истории программы.",
+            "path": "loyalty/LOY-02 — Срок действия и аннулирование баллов.md",
+            "url": "/docs-bank/LOY-02",
+            "score": 0.032522,
+            "metric": "rrf",
+            "cited": false
+          },
+          {
+            "id": "LOY-02:2",
+            "title": "LOY-02",
+            "text": "При полном возврате покупки снимите все начисленные за неё баллы. Код REV в истории означает перерасчёт после возврата, а не истечение срока. При частичном возврате применяйте LOY-03.",
+            "path": "loyalty/LOY-02 — Срок действия и аннулирование баллов.md",
+            "url": "/docs-bank/LOY-02",
+            "score": 0.032522,
+            "metric": "rrf",
+            "cited": false
+          }
+        ],
+        "answer": null,
+        "search_ms": 826,
+        "generation_ms": 0,
+        "unknown_citations": [],
+        "evaluation": {
+          "found": 1,
+          "total": 1,
+          "complete": true,
+          "checks": [
+            {
+              "source": "LOY-02:2",
+              "quote": "Код REV в истории означает перерасчёт после возврата",
+              "hits": [
+                "LOY-02:2"
+              ]
+            }
+          ]
+        },
+        "mode": "student-v3 · гибрид BM25 + векторы",
+        "generation_error": null,
+        "elapsed_ms": 826,
         "question": "Что означает REV в истории программы? Срок баллов истёк?"
       },
       "Q34": {
-        "error": "OpenRouter вернул HTTP 429 для text-embedding-3-small. Превышен лимит запросов. Повторите позже.",
+        "sources": [
+          {
+            "id": "FLY-11:2",
+            "title": "FLY-11",
+            "text": "В карточке заказа признак перехода из банка обозначен HZ_APP. Если клиент подтверждает переход из банка, а метка отсутствует, передайте номер заказа на ручную сверку в отдел лояльности. Не обещайте доплату.",
+            "path": "loyalty/promos/FLY-11 — Акция «Взлёт» — проверка перехода из приложения банка.md",
+            "url": "/docs-bank/FLY-11",
+            "score": 0.032787,
+            "metric": "rrf",
+            "cited": false
+          },
+          {
+            "id": "FLY-11:1",
+            "title": "FLY-11",
+            "text": "Покупатель переходит из раздела «Путешествия» приложения «Горизонт» на сайт «Облако» и оплачивает билет в той же сессии. Переход из поисковика, письма или собственного приложения партнёра права на повышение не даёт.",
+            "path": "loyalty/promos/FLY-11 — Акция «Взлёт» — проверка перехода из приложения банка.md",
+            "url": "/docs-bank/FLY-11",
+            "score": 0.032258,
+            "metric": "rrf",
+            "cited": false
+          }
+        ],
+        "answer": null,
+        "search_ms": 860,
+        "generation_ms": 0,
+        "unknown_citations": [],
+        "evaluation": {
+          "found": 1,
+          "total": 1,
+          "complete": true,
+          "checks": [
+            {
+              "source": "FLY-11:2",
+              "quote": "В карточке заказа признак перехода из банка обозначен HZ_APP.",
+              "hits": [
+                "FLY-11:2"
+              ]
+            }
+          ]
+        },
+        "mode": "student-v3 · гибрид BM25 + векторы",
+        "generation_error": null,
+        "elapsed_ms": 860,
         "question": "Что за метка HZ_APP и что делать, если клиент подтверждает переход из банка, а её нет?"
       },
       "Q35": {
-        "error": "OpenRouter вернул HTTP 429 для text-embedding-3-small. Превышен лимит запросов. Повторите позже.",
+        "sources": [
+          {
+            "id": "MCC-09:2",
+            "title": "MCC-09",
+            "text": "6012,финансовые услуги,нет,исключение,2026-01-01",
+            "path": "loyalty/MCC-09 — Базовый кешбэк и исключения по кодам MCC.csv",
+            "url": "/docs-bank/MCC-09",
+            "score": 0.032522,
+            "metric": "rrf",
+            "cited": false
+          },
+          {
+            "id": "MCC-09:3",
+            "title": "MCC-09",
+            "text": "6011,выдача наличных,нет,исключение,2026-01-01",
+            "path": "loyalty/MCC-09 — Базовый кешбэк и исключения по кодам MCC.csv",
+            "url": "/docs-bank/MCC-09",
+            "score": 0.032522,
+            "metric": "rrf",
+            "cited": false
+          }
+        ],
+        "answer": null,
+        "search_ms": 646,
+        "generation_ms": 0,
+        "unknown_citations": [],
+        "evaluation": {
+          "found": 1,
+          "total": 1,
+          "complete": true,
+          "checks": [
+            {
+              "source": "MCC-09:2",
+              "quote": "6012,финансовые услуги,нет,исключение,2026-01-01",
+              "hits": [
+                "MCC-09:2"
+              ]
+            }
+          ]
+        },
+        "mode": "student-v3 · гибрид BM25 + векторы",
+        "generation_error": null,
+        "elapsed_ms": 646,
         "question": "Есть ли базовый кешбэк по MCC 6012?"
       },
       "Q36": {
-        "error": "OpenRouter вернул HTTP 429 для text-embedding-3-small. Превышен лимит запросов. Повторите позже.",
+        "sources": [
+          {
+            "id": "MCC-09:8",
+            "title": "MCC-09",
+            "text": "4215,курьерская доставка,нет,исключение,2026-01-01",
+            "path": "loyalty/MCC-09 — Базовый кешбэк и исключения по кодам MCC.csv",
+            "url": "/docs-bank/MCC-09",
+            "score": 0.032522,
+            "metric": "rrf",
+            "cited": false
+          },
+          {
+            "id": "MCC-09:5",
+            "title": "MCC-09",
+            "text": "5814,быстрое питание,да,обычная ставка,2026-01-01",
+            "path": "loyalty/MCC-09 — Базовый кешбэк и исключения по кодам MCC.csv",
+            "url": "/docs-bank/MCC-09",
+            "score": 0.032266,
+            "metric": "rrf",
+            "cited": false
+          }
+        ],
+        "answer": null,
+        "search_ms": 628,
+        "generation_ms": 0,
+        "unknown_citations": [],
+        "evaluation": {
+          "found": 1,
+          "total": 1,
+          "complete": true,
+          "checks": [
+            {
+              "source": "MCC-09:5",
+              "quote": "5814,быстрое питание,да,обычная ставка,2026-01-01",
+              "hits": [
+                "MCC-09:5"
+              ]
+            }
+          ]
+        },
+        "mode": "student-v3 · гибрид BM25 + векторы",
+        "generation_error": null,
+        "elapsed_ms": 628,
         "question": "MCC 5814, а не 4215. Полагается ли обычный кешбэк?"
       },
       "Q37": {
-        "error": "OpenRouter вернул HTTP 429 для text-embedding-3-small. Превышен лимит запросов. Повторите позже.",
+        "sources": [
+          {
+            "id": "CARD-01:1",
+            "title": "CARD-01",
+            "text": "Стоимость обслуживания составляет 99 ₽ в месяц. При покупках от 10 000 ₽ за предыдущий календарный месяц плата не взимается. Комиссию списывают первого числа.",
+            "path": "cards/CARD-01 — Стоимость обслуживания дебетовых карт Standard и Premium.md",
+            "url": "/docs-bank/CARD-01",
+            "score": 0.032787,
+            "metric": "rrf",
+            "cited": false
+          },
+          {
+            "id": "CARD-01:2",
+            "title": "CARD-01",
+            "text": "Стоимость обслуживания составляет 1 990 ₽ в месяц. При покупках от 80 000 ₽ за предыдущий календарный месяц плата не взимается. Комиссию списывают первого числа.",
+            "path": "cards/CARD-01 — Стоимость обслуживания дебетовых карт Standard и Premium.md",
+            "url": "/docs-bank/CARD-01",
+            "score": 0.032258,
+            "metric": "rrf",
+            "cited": false
+          }
+        ],
+        "answer": null,
+        "search_ms": 703,
+        "generation_ms": 0,
+        "unknown_citations": [],
+        "evaluation": {
+          "found": 1,
+          "total": 2,
+          "complete": false,
+          "checks": [
+            {
+              "source": "CARD-01:1",
+              "quote": "Стоимость обслуживания составляет 99 ₽ в месяц. При покупках от 10 000 ₽",
+              "hits": [
+                "CARD-01:1"
+              ]
+            },
+            {
+              "source": "CARD-01:1",
+              "quote": "§ 1. Standard",
+              "hits": []
+            }
+          ]
+        },
+        "mode": "student-v3 · гибрид BM25 + векторы",
+        "generation_error": null,
+        "elapsed_ms": 703,
         "question": "Сколько стоит обслуживание обычной дебетовой Standard, если в ноябре покупок было на 9 000 ₽? Спрашиваю про декабрь."
       },
       "Q38": {
