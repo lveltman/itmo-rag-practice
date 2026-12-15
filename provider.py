@@ -12,6 +12,8 @@ from dotenv import load_dotenv
 ROOT = Path(__file__).resolve().parent
 load_dotenv(ROOT / ".env")
 KEY = os.getenv("OPENROUTER_API_KEY", "").strip()
+# OpenAI-совместимый прокси вместо OpenRouter, если задан в .env
+BASE_URL = os.getenv("OPENROUTER_BASE_URL", "").strip().rstrip("/") or "https://openrouter.ai/api/v1"
 MODEL = os.getenv("CHAT_MODEL", "openai/gpt-6-luna")
 EMBED = os.getenv("EMBEDDING_MODEL", "openai/text-embedding-3-small")
 CACHE = ROOT / ".cache"
@@ -27,7 +29,7 @@ def request(endpoint, **payload):
         raise ProviderError("Добавьте OPENROUTER_API_KEY в .env и перезапустите сервер.")
     try:
         r = httpx.post(
-            "https://openrouter.ai/api/v1/" + endpoint,
+            f"{BASE_URL}/{endpoint}",
             headers={"Authorization": f"Bearer {KEY}"},
             json=payload, timeout=40,
         )
